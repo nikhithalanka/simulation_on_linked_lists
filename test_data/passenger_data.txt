@@ -1,0 +1,63 @@
+PASSENGER DATA - Train Reservation System
+==========================================
+
+Valid Passenger Names:
+----------------------
+John Smith
+Sarah Johnson
+Michael Brown
+Emma Davis
+Robert Wilson
+Lisa Anderson
+James Martin
+Patricia Garcia
+David Rodriguez
+Jennifer Martinez
+Christopher Lee
+Mary White
+Daniel Harris
+Elizabeth Clark
+Matthew Lewis
+Jennifer Young
+Anthony Hall
+Michelle Allen
+Mark King
+Sandra Wright
+Donald Lopez
+Dorothy Hill
+Steven Scott
+Martha Green
+Paul Adams
+Diane Nelson
+
+Valid Seat Numbers:
+-------------------
+Range: 1 to 100
+Typical assignments:
+- Seats 1-25: General Booking
+- Seats 26-50: First Class
+- Seats 51-75: Business Class
+- Seats 76-100: Premium Class
+
+Test Seat Assignments:
+----------------------
+Seat 1 - John Smith
+Seat 5 - Sarah Johnson
+Seat 10 - Michael Brown
+Seat 15 - Emma Davis
+Seat 20 - Robert Wilson
+Seat 25 - Lisa Anderson
+Seat 30 - James Martin
+Seat 35 - Patricia Garcia
+Seat 40 - David Rodriguez
+Seat 45 - Jennifer Martinez
+Seat 50 - Christopher Lee
+Seat 55 - Mary White
+Seat 60 - Daniel Harris
+Seat 65 - Elizabeth Clark
+Seat 70 - Matthew Lewis
+Seat 75 - Jennifer Young
+Seat 80 - Anthony Hall
+Seat 85 - Michelle Allen
+Seat 90 - Mark King
+Seat 95 - Sandra Wright

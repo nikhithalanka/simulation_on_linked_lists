@@ -1,0 +1,62 @@
+QUICK START GUIDE - Train Reservation System
+==============================================
+
+Menu Options:
+=============
+
+Option 1: Book Seat
+-------------------
+Prompts:
+- Enter Seat No: (integer from 1-100)
+- Enter Name: (string up to 50 characters)
+
+Actions:
+✅ Books seat if available
+❌ Shows error if seat already booked
+
+Example:
+Enter Seat No: 101
+Enter Name: John Smith
+Result: ✅ Seat 101 booked successfully for John Smith!
+
+---
+
+Option 2: Cancel Seat
+---------------------
+Prompts:
+- Enter Seat No to Cancel: (integer)
+
+Actions:
+✅ Cancels booking if seat exists
+❌ Shows error if seat not found
+
+Example:
+Enter Seat No to Cancel: 101
+Result: ✅ Seat 101 cancelled successfully!
+
+---
+
+Option 3: Display Passengers
+-----------------------------
+No prompts required
+Shows complete list of all booked passengers with seat numbers
+
+---
+
+Option 4: Exit
+--------------
+No prompts required
+Terminates the program
+
+---
+
+EDGE CASES TO TEST:
+===================
+1. Booking same seat twice
+2. Cancelling non-existent seat
+3. Cancelling already cancelled seat
+4. Booking with empty name
+5. Booking with special characters in name
+6. Invalid menu choice (5, -1, 0)
+7. Non-integer inputs for seat number
+8. Names exceeding 50 characters

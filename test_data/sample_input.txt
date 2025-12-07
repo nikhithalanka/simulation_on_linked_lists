@@ -1,0 +1,81 @@
+SAMPLE TEST CASE - Train Reservation System
+==============================================
+
+Test Case 1: Book Multiple Seats
+--------------------------------
+Choice: 1
+Seat No: 101
+Name: John Smith
+
+Choice: 1
+Seat No: 102
+Name: Sarah Johnson
+
+Choice: 1
+Seat No: 103
+Name: Michael Brown
+
+Choice: 1
+Seat No: 104
+Name: Emma Davis
+
+Expected Output:
+✅ Seat 101 booked successfully for John Smith!
+✅ Seat 102 booked successfully for Sarah Johnson!
+✅ Seat 103 booked successfully for Michael Brown!
+✅ Seat 104 booked successfully for Emma Davis!
+
+Test Case 2: Attempt Duplicate Booking
+---------------------------------------
+Choice: 1
+Seat No: 101
+Name: Robert Wilson
+
+Expected Output:
+❌ Seat 101 is already booked!
+
+Test Case 3: Display All Passengers
+------------------------------------
+Choice: 3
+
+Expected Output:
+--- Passenger List ---
+Seat No: 104 | Name: Emma Davis
+Seat No: 103 | Name: Michael Brown
+Seat No: 102 | Name: Sarah Johnson
+Seat No: 101 | Name: John Smith
+----------------------
+
+Test Case 4: Cancel a Seat
+---------------------------
+Choice: 2
+Seat No: 102
+
+Expected Output:
+✅ Seat 102 cancelled successfully!
+
+Test Case 5: Display After Cancellation
+----------------------------------------
+Choice: 3
+
+Expected Output:
+--- Passenger List ---
+Seat No: 104 | Name: Emma Davis
+Seat No: 103 | Name: Michael Brown
+Seat No: 101 | Name: John Smith
+----------------------
+
+Test Case 6: Cancel Non-existent Seat
+-------------------------------------
+Choice: 2
+Seat No: 999
+
+Expected Output:
+❌ Seat 999 not found!
+
+Test Case 7: Exit Program
+--------------------------
+Choice: 4
+
+Expected Output:
+Exiting... Goodbye!

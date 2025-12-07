@@ -1,0 +1,72 @@
+EXPECTED OUTPUT REFERENCE - Train Reservation System
+====================================================
+
+1. SUCCESSFUL BOOKING
+---------------------
+✅ Seat [SEAT_NO] booked successfully for [NAME]!
+
+Example:
+✅ Seat 101 booked successfully for John Smith!
+
+2. DUPLICATE BOOKING ERROR
+---------------------------
+❌ Seat [SEAT_NO] is already booked!
+
+Example:
+❌ Seat 101 is already booked!
+
+3. SUCCESSFUL CANCELLATION
+---------------------------
+✅ Seat [SEAT_NO] cancelled successfully!
+
+Example:
+✅ Seat 102 cancelled successfully!
+
+4. SEAT NOT FOUND ERROR
+------------------------
+❌ Seat [SEAT_NO] not found!
+
+Example:
+❌ Seat 999 not found!
+
+5. NO PASSENGERS MESSAGE
+------------------------
+No passengers booked yet.
+
+6. PASSENGER LIST DISPLAY
+--------------------------
+--- Passenger List ---
+Seat No: [SEAT_NO] | Name: [NAME]
+Seat No: [SEAT_NO] | Name: [NAME]
+... (more entries)
+----------------------
+
+Example:
+--- Passenger List ---
+Seat No: 104 | Name: Emma Davis
+Seat No: 103 | Name: Michael Brown
+Seat No: 101 | Name: John Smith
+----------------------
+
+7. MENU DISPLAY
+---------------
+🚆 Train Reservation System
+1. Book Seat
+2. Cancel Seat
+3. Display Passengers
+4. Exit
+Enter your choice:
+
+8. INPUT PROMPTS
+----------------
+Enter Seat No: 
+Enter Name: 
+Enter Seat No to Cancel: 
+
+9. EXIT MESSAGE
+----------------
+Exiting... Goodbye!
+
+10. INVALID CHOICE MESSAGE
+---------------------------
+Invalid choice! Try again.
